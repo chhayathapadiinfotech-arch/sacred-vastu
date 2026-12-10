@@ -157,11 +157,8 @@ function App() {
     <div className="min-h-screen overflow-x-hidden bg-white text-[#173a24]">
       <header className="sticky top-0 z-40 h-16 border-b border-[#dfe8db]/80 bg-white/85 backdrop-blur-xl">
         <div className="mx-auto flex h-full max-w-6xl items-center justify-between px-5">
-          <button type="button" onClick={() => scrollTo('top')} aria-label="Back to top" className="group relative shrink-0">
-            <span className="absolute -inset-1 rounded-full bg-[#f5a623]/20 opacity-0 blur-sm transition-opacity group-hover:opacity-100" />
-            <span className="relative flex h-10 w-10 items-center justify-center rounded-full border border-[#e6d3a7] bg-[#fffaf0] shadow-[0_4px_12px_rgba(14,59,30,0.08)] transition-transform group-hover:scale-105">
-              <img src="/image.png" alt="Magnetism emblem" className="h-9 w-9 object-contain" />
-            </span>
+          <button type="button" onClick={() => scrollTo('top')} aria-label="Back to top" className="group relative shrink-0 transition-transform hover:scale-[1.02]">
+            <img src="/sacred-energy-vastu-logo.webp" alt="Sacred Energy Vastu" className="relative h-12 w-[120px] object-contain sm:w-[150px]" />
           </button>
 
           <nav className="hidden items-center gap-0 rounded-full border border-[#e1e9de] bg-[#f6faf4] p-1 md:flex">
@@ -357,7 +354,7 @@ function App() {
 
       <footer className="bg-[#0e3b1e] py-9 text-[#d8e7d4]">
         <div className="mx-auto max-w-6xl px-5">
-          <div className="flex flex-col gap-7 border-b border-white/10 pb-7 lg:flex-row lg:items-center lg:justify-between"><div className="flex items-center gap-4"><img src="/image.png" alt="Magnetism emblem" className="h-8 w-8 object-contain" /><p className="text-sm text-[#c5d8c2]">Holistic Magnetism Healing & Conscious Energy Alignment</p></div><div className="flex flex-wrap gap-x-5 gap-y-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#a8c2a5]"><button type="button" onClick={() => scrollTo('magnetism')} className="transition-colors hover:text-white">Magnetism</button><button type="button" onClick={() => scrollTo('javanese')} className="transition-colors hover:text-white">Javanese Magnetism</button><button type="button" onClick={() => scrollTo('sessions')} className="transition-colors hover:text-white">Sessions</button><button type="button" onClick={() => scrollTo('faq')} className="transition-colors hover:text-white">FAQ</button></div></div>
+          <div className="flex flex-col gap-7 border-b border-white/10 pb-7 lg:flex-row lg:items-center lg:justify-between"><div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center"><img src="/sacred-energy-vastu-logo.webp" alt="Sacred Energy Vastu" className="h-16 w-[160px] rounded-lg bg-white object-contain p-1" /><p className="text-sm text-[#c5d8c2]">Holistic Magnetism Healing & Conscious Energy Alignment</p></div><div className="flex flex-wrap gap-x-5 gap-y-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#a8c2a5]"><button type="button" onClick={() => scrollTo('magnetism')} className="transition-colors hover:text-white">Magnetism</button><button type="button" onClick={() => scrollTo('javanese')} className="transition-colors hover:text-white">Javanese Magnetism</button><button type="button" onClick={() => scrollTo('sessions')} className="transition-colors hover:text-white">Sessions</button><button type="button" onClick={() => scrollTo('faq')} className="transition-colors hover:text-white">FAQ</button></div></div>
           <div className="flex flex-col gap-3 pt-5 text-[11px] text-[#95b294] sm:flex-row sm:items-center sm:justify-between"><span className="flex items-center gap-2"><MessageCircle size={14} className="text-[#f5a623]" /> +91-82877 05632 <span className="text-white/25">•</span> Greater Noida, U.P.</span><span>© 2026 All Rights Reserved.</span></div>
         </div>
       </footer>
