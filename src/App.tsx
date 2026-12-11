@@ -21,13 +21,13 @@ import {
   Zap,
 } from 'lucide-react';
 
-const heroImage = 'https://images.pexels.com/photos/8289759/pexels-photo-8289759.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
+const heroImage = '/javanese-magnetism-award.webp';
 const offeringImages = {
   healing: 'https://images.pexels.com/photos/13865964/pexels-photo-13865964.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
   javanese: 'https://images.pexels.com/photos/3228845/pexels-photo-3228845.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
   reset: 'https://images.pexels.com/photos/5002751/pexels-photo-5002751.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
 };
-const practitionerImage = '/image copy.png';
+const practitionerImage = '/sandeep-sharma.webp';
 const whatsappUrl = 'https://wa.me/918287705632';
 
 type ServiceId = 'healing' | 'javanese' | 'reset';
@@ -216,12 +216,23 @@ function App() {
             <div className="relative flex justify-start lg:col-span-5 lg:justify-end">
               <div className="pointer-events-none absolute -inset-5 rounded-[34px] bg-[radial-gradient(circle_at_70%_35%,rgba(245,166,35,0.35),transparent_53%),radial-gradient(circle_at_25%_75%,rgba(46,125,50,0.23),transparent_54%)] blur-xl" />
               <div className="relative overflow-hidden rounded-2xl border-8 border-white shadow-[0_20px_50px_rgba(14,59,30,0.12)]">
-                <img src={heroImage} alt="Woman finding calm among lush green leaves" className="h-[340px] lg:h-[380px] w-full max-w-[440px] object-cover rounded-2xl" />
-                <div className="absolute bottom-4 left-4 flex items-center gap-2.5 rounded-xl border border-white/60 bg-white/90 px-3.5 py-3 shadow-lg backdrop-blur-md">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#eaf4e8] text-[#2e7d32]"><GlowingDot /></span>
-                  <span className="text-[11px] font-bold leading-4 text-[#0e3b1e]">Online & In-Person<br /><span className="font-normal text-[#68806c]">Guidance available</span></span>
-                </div>
+                <img src={heroImage} alt="Sandeep Sharma receiving his Javanese Magnetism award" className="h-[400px] w-full max-w-[500px] rounded-2xl object-cover lg:h-[440px]" />
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="ultimate-magnetism" className="relative overflow-hidden bg-[#0e3b1e] py-14 text-white lg:py-20">
+          <div className="pointer-events-none absolute -right-28 -top-24 h-96 w-96 rounded-full bg-[#f5a623]/15 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-36 left-0 h-96 w-96 rounded-full bg-[#70a96a]/15 blur-3xl" />
+          <div className="relative mx-auto max-w-6xl px-5">
+            <div className="mb-9 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+              <div><p className="section-label section-label-dark">Tradition, recognition & practice</p><h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold leading-tight tracking-[-0.03em] sm:text-4xl lg:text-5xl">The Ultimate <span className="text-[#f5c66f]">Javanese Magnetism</span></h2></div>
+              <p className="max-w-sm text-sm leading-6 text-[#c5d8c2]">Meet Sandeep Sharma and explore the practice through a personal introduction and a moment of recognition.</p>
+            </div>
+            <div className="overflow-hidden rounded-3xl border border-white/10 bg-[#173f27] p-3 shadow-[0_22px_60px_rgba(0,0,0,0.2)] sm:p-5">
+              <div className="mb-3 flex items-center justify-between px-1 sm:mb-4"><span className="text-[9px] font-extrabold uppercase tracking-[0.16em] text-[#f5c66f]">A closer look</span><span className="rounded-full bg-white/10 px-2.5 py-1 text-[9px] text-[#d0dfcc]">Watch the introduction</span></div>
+              <video className="aspect-[2/1] w-full rounded-2xl bg-black object-contain sm:rounded-[20px]" controls preload="metadata" playsInline poster="/javanese-magnetism-award.webp" aria-label="Sandeep Sharma, Magnetism Healing video"><source src="/Magnetism-Healing.mp4" type="video/mp4" />Your browser does not support embedded video.</video>
             </div>
           </div>
         </section>
